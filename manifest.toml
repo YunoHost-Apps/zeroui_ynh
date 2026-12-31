@@ -7,7 +7,7 @@ name = "ZeroUI"
 description.en = "Web user interface for a ZeroTier network controller"
 description.fr = "Interface utilisateur web pour un contrôleur de réseau ZeroTier"
 
-version = "1.5.8~ynh2"
+version = "2.0.0~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -43,8 +43,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/dec0dOS/zero-ui/archive/refs/tags/v1.5.8.tar.gz"
-        sha256 = "465ec7d0b90296720b6cbee8f2b4dfa03fdbfd525cbdf04a55d0754709ea71e0"
+        url = "https://github.com/dec0dOS/zero-ui/archive/refs/tags/v2.0.0.tar.gz"
+        sha256 = "57df60f4c20b416bce14cef52cefe0074fdfe1e343ba2d8567a2253322dc5a96"
 
         autoupdate.strategy = "latest_github_tag"
 
